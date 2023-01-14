@@ -1,5 +1,5 @@
 # 1. Story Epic:
-Video Chat with a hairstylist – they can give advice and walk you through how to cut your own hair at home by yourself
+Site where professional hairstylists can post their skills, and users can book appointments with a hairstylist where they will video chat and the hairstylist can give recommendations, walk them through a haircut or doing a certain hairstyle.
 
 ### 1.1 Video Chat
 > 1.1.1 User Story - James
