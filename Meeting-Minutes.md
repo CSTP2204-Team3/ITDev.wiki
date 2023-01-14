@@ -14,4 +14,4 @@ Decided Idea: Video Chat with specialist
 
 Everyone in the group has experience with NextJS and MongoDB so we are leaning towards those for a tech stack 
 
-Work to do for next week: Decide on name for project, start project setup
+Work to do for next week: Decide on name for project, start on wireframes/project design, start project setup
