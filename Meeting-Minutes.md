@@ -4,6 +4,8 @@
 
 7:00 – 7:30 PM 
 
+Everyone was present in the meeting.
+
 Discussed Ideation 
 
 Decided Idea: Video Chat with specialist 
