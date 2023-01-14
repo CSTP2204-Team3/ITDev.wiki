@@ -12,6 +12,8 @@ Discussed Ideation
 
 Decided Idea: Video Chat with specialist 
 
+<img width="364" alt="Screenshot 2023-01-13 at 5 56 58 PM" src="https://user-images.githubusercontent.com/83609351/212445696-f89d5f01-d71d-4c6e-95ae-57c2f917d44d.png">
+
 Everyone in the group has experience with NextJS and MongoDB so we are leaning towards those for a tech stack 
 
 Work to do for next week: Decide on name for project, start on wireframes/project design, start project setup
