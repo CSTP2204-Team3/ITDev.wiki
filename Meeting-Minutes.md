@@ -12,7 +12,7 @@
 
 - Decided Idea: Video Chat with specialist 
 
-- Came up with project user stories
+- Came up with project user stories - see Ideation and User Stories
 
 - Everyone in the group has experience with NextJS and MongoDB so we are leaning towards those for a tech stack 
 
