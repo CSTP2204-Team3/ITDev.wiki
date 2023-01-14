@@ -8,6 +8,8 @@ Everyone was present in the meeting.
 
 Discussed Ideation 
 
+[Ideation Figma](https://www.figma.com/file/7hJcPa3rpWtABe5qDjnwMm/Ideation?node-id=0%3A1&t=QN4FepUD8i0nq0YN-1)
+
 Decided Idea: Video Chat with specialist 
 
 Everyone in the group has experience with NextJS and MongoDB so we are leaning towards those for a tech stack 
