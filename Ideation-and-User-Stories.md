@@ -3,6 +3,7 @@ Site where professional hairstylists can post their skills, and users can book a
 
 ### 1.1 Video Chat
 > 1.1.1 User Story - James
+
 > I want to change my hairstyle. I search on the Internet what style I should change to. I can't find the right answer for my situation. Leave a question on the "Video chat with specialist" app. A professional hairstylist leaves an answer.  I make an appointment with a hair stylist that suits me.
 
 ### 1.2 Profile for professional users
