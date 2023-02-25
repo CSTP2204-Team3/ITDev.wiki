@@ -1,6 +1,6 @@
 # Meeting Minutes
 
-## Meeting #1
+## Meeting
 
 7:00 – 7:30 PM 
 
@@ -19,7 +19,7 @@
 - Work to do for next week: Decide on name for project, start on wireframes/project design, start project setup
 
 
-## Meeting #2
+## Meeting
 
 Jan 22, 2023
 
@@ -48,3 +48,58 @@ Jan 22, 2023
 - worked on ideation, naming, and design
 - No major blockers
 - For next week, she is working on the UI and dependancy graph
+
+
+
+## Meeting
+
+Feb 10, 2023
+
+7:00 – 7:30 PM 
+
+- Assigned midterm tasks
+
+> James
+- Working on profile page
+- Working on landing page
+
+> Keisuke
+- Working on login backend + making the front end match the design better
+- Working on Professional View page
+
+> Karla
+- Working on register backend
+- Data models
+- Database implementation
+
+> Kelsey
+- Working on presentation
+- Working on Professional Profile page
+
+
+
+## Meeting
+
+Feb 18, 2023
+
+8:30 – 9:00 PM 
+
+- Discussed new features that were suggested during the midterm
+- Video uploading is a good idea for artist portfolios
+- Questions previously asked and answered can be archived and brought up with search results
+- Discussed the group needing to take initiative on the remaining tasks (everyone needs to pick one, let the group know)
+
+> James
+- Will pick a task
+
+> Keisuke
+- Will pick a task
+
+> Karla
+- Working on the validation + hashing for passwords
+- Possibly updating the design to be more modern
+
+> Kelsey
+- The next week will be busy so not sure how much I can get done
+- If I have time, I would like to work on the questions page
+
